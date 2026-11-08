@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "raja.aimlinux",
+  "name": "AimLinux",
+  "version": "1.0.0",
+  "author": "Raja",
+  "license": "MIT",
+  "description": "Use your Android phone as a laser pointer / trackpad over Bluetooth LE. Click the bar icon to turn the receiver on or off.",
+  "kinds": ["service", "bar-widget"],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "widget/BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "AimLinux",
+    "description": "Phone pointer receiver. Click to toggle; hover for status.",
+    "category": "Devices",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "receiverPath": "/home/raja/Projects/AimLinux/receiver/aimlinux.py",
+      "range": 28,
+      "smoothing": "medium",
+      "monitor": "",
+      "invertX": false,
+      "invertY": false,
+      "approveAll": false,
+      "autoStart": false
+    },
+    "schema": [
+      {"key": "autoStart", "type": "boolean", "label": "Start with the shell", "defaultValue": false},
+      {"key": "range", "type": "integer", "label": "Range (degrees to screen edge)", "min": 10, "max": 60, "step": 1, "defaultValue": 28, "description": "Lower = faster cursor, higher = more precise."},
+      {"key": "smoothing", "type": "enum", "label": "Smoothing", "options": ["low", "medium", "high"], "defaultValue": "medium"},
+      {"key": "monitor", "type": "string", "label": "Monitor", "defaultValue": "", "description": "Monitor name to aim at (e.g. eDP-1). Empty = focused monitor."},
+      {"key": "invertX", "type": "boolean", "label": "Invert horizontal", "defaultValue": false},
+      {"key": "invertY", "type": "boolean", "label": "Invert vertical", "defaultValue": false},
+      {"key": "approveAll", "type": "boolean", "label": "Skip approval (insecure)", "defaultValue": false, "description": "Otherwise new phones are approved from a desktop notification."},
+      {"key": "receiverPath", "type": "string", "label": "Receiver script", "defaultValue": "/home/raja/Projects/AimLinux/receiver/aimlinux.py"}
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+  <!-- click ripples -->
+  <path android:strokeColor="#FF4D5E" android:strokeWidth="3" android:strokeAlpha="0.9" android:pathData="M44,44m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0"/>
+  <path android:strokeColor="#FF4D5E" android:strokeWidth="2" android:strokeAlpha="0.45" android:pathData="M44,44m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+  <path android:fillColor="#FF4D5E" android:pathData="M44,44m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+  <!-- cursor arrow -->
+  <path android:fillColor="#FFFFFF" android:strokeColor="#101218" android:strokeWidth="2" android:strokeLineJoin="round" android:pathData="M46,40L46,82L56,73L63,88L70,85L63,70L76,70Z"/>
+</vector>
