@@ -104,3 +104,7 @@ After you edit the plugin files, run `omarchy restart shell`. Saving them alone 
 ## Documentation
 
 - [Wire protocol](PROTOCOL.md): the BLE service, its characteristics, and the packet layout. It is identical to AimMac's.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
